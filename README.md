@@ -132,7 +132,7 @@ Random brigthness adjustment of between -25 and +25 percent
 
 ## *Contact*
 
-To learn more about this project and others:
+Learn more about this project and others:
 
 - [*Portfolio*](https://www.yashpatel.work/)
 - [*LinkedIn*](https://www.linkedin.com/in/yashsanjaykumarpatel/)
