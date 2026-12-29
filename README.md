@@ -1,4 +1,9 @@
 # Grass-weed Detection using Instance Segmentation - YOLOv8
+
+![Weed detection: a video frame with each weed outlined in red and given a confidence score](images/banner.png)
+
+![How it works: upload a video, YOLOv8 detects weeds in each frame, each weed is marked, then download the result](images/how-it-works.png)
+
 In this project, YOLOv8 algorithm was used for video-object detection task specifically on weed grass, trained on [Dataset](https://universe.roboflow.com/weed-detection-ojsbj/weed-detection-twccc). Inference on video data was performed using Convolutional Neural Network (CNN) and was showcased using Flask Framework. A custom pretrained YOLOv8 model was utilized, which can be downloaded from the official YOLO [Website](https://pjreddie.com/darknet/yolo/)
 
 ### Implmentation ScreenShot 
